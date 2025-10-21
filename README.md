@@ -1,2 +1,25 @@
-# parallel-audio-analyzer
-Distributed STFT and tempo estimation in C with MPI and FFTW. Academic project for Parallel Computing (UTN-FRM, 2025) — analyzes WAV audio files to compute spectrograms, extract spectral features, and estimate BPM while evaluating performance metrics such as speedup, efficiency, and scalability.
+# STFT-BPM Parallel Analyzer
+
+Proyecto académico desarrollado en la cátedra **Computación Paralela (UTN-FRM, 2025)**.  
+Analiza archivos de audio mediante **Transformada de Fourier de corto tiempo (STFT)** y estima su **tempo (BPM)** utilizando **procesamiento paralelo con MPI**.
+
+---
+
+## Objetivo
+
+Implementar un **pipeline de análisis de audio distribuido** que:
+1. Calcule el **espectrograma** (STFT) de una o varias canciones.
+2. Extraiga **features espectrales** (energía, centroid, roll-off, flux).
+3. Determine el **tempo (BPM)** mediante **autocorrelación**.
+4. Evalúe **rendimiento, speedup, eficiencia, balanceo y escalabilidad**.
+
+---
+
+## Integrantes
+
+- CRUZ, Leila
+- FIORE, Guillermina
+- FRAN, Máximo
+- MARTIN, Bautista
+- VAZQUEZ, Juan
+---
